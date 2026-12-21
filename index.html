@@ -354,7 +354,7 @@ const mel=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],
 const CH={C:[60,64,67],G:[59,62,67],F:[60,65,69]};
 const chords=[[1,'C'],[4,'G'],[7,'G'],[10,'C'],[13,'C'],[16,'F'],[19,'F'],[21,'C'],[22,'G'],[23,'C']];
 const beat=.46,LOOP=28;
-let ctx,master,on=false,timer,started=false;
+let ctx,master,on=false,started=false;
 function audio(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();return ctx}
 function bell(f,t,d,vol,dest){
  [[1,1],[2.01,.35],[3.98,.12]].forEach(([h,v])=>{
@@ -372,20 +372,42 @@ function playLoop(t0){
    bell(F(tri[(x-b)%3]),tt,.8,.05,dest);
    if((x-b)%3===0)bell(F(tri[0]-12),tt,1.2,.08,dest);}
  });
- timer=setTimeout(()=>{if(on&&master===dest)playLoop(t0+LOOP*beat)},(t0+LOOP*beat-ctx.currentTime-1)*1000);
+}
+/* render the loop once into a WAV, then play it with an <audio> element:
+   starts on the first tap, loops by itself, ignores the iPhone silent switch */
+const song=new Audio();song.loop=true;song.preload='auto';song.volume=1;
+let ready=false;
+function wav(buf){
+ const d=buf.getChannelData(0),n=d.length,sr=buf.sampleRate;let pk=0;
+ for(let i=0;i<n;i++){const a=Math.abs(d[i]);if(a>pk)pk=a}
+ const k=pk?.97/pk:1,b=new DataView(new ArrayBuffer(44+n*2));
+ const w=(o,s)=>{for(let i=0;i<s.length;i++)b.setUint8(o+i,s.charCodeAt(i))};
+ w(0,'RIFF');b.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);
+ b.setUint32(24,sr,true);b.setUint32(28,sr*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,n*2,true);
+ for(let i=0;i<n;i++){const v=Math.tanh(d[i]*k*1.25)/Math.tanh(1.25);b.setInt16(44+i*2,Math.max(-1,Math.min(1,v))*32767,true)}
+ return new Blob([b],{type:'audio/wav'});
+}
+try{
+ const OC=window.OfflineAudioContext||window.webkitOfflineAudioContext,sr=22050;
+ const oc=new OC(1,Math.ceil(LOOP*beat*sr),sr);
+ ctx=oc;master=oc.createGain();master.connect(oc.destination);playLoop(0);ctx=undefined;master=undefined;
+ let fin=false;const done=buf=>{if(fin)return;fin=true;song.src=URL.createObjectURL(wav(buf));ready=true;if(on)song.play().catch(()=>{})};
+ oc.oncomplete=e=>done(e.renderedBuffer);
+ const pr=oc.startRendering();if(pr&&pr.then)pr.then(done);
+}catch(e){ctx=undefined}
+function ui(){
+ $('#song').textContent=on?'Matikan musik':'Putar musik ulang tahun';
+ $('#mfab').setAttribute('aria-pressed',on);$('#mfab').classList.toggle('on',on);
 }
 function setMusic(v){
- try{
-  audio();
-  if(v&&!on){master=ctx.createGain();master.gain.value=.9;master.connect(ctx.destination);on=true;playLoop(ctx.currentTime+.1)}
-  if(!v&&on){on=false;clearTimeout(timer);const m=master;m.gain.setTargetAtTime(0,ctx.currentTime,.05);setTimeout(()=>m.disconnect(),400)}
-  $('#song').textContent=on?'Matikan musik':'Putar musik ulang tahun';
-  $('#mfab').setAttribute('aria-pressed',on);$('#mfab').classList.toggle('on',on);
- }catch(e){$('#song').textContent='Suara tidak tersedia'}
+ on=v;
+ if(v){const p=ready?song.play():null;if(p&&p.catch)p.catch(()=>{on=false;ui()})}else song.pause();
+ ui();
 }
 [$('#song'),$('#mfab')].forEach(b=>b.addEventListener('click',()=>{started=true;setMusic(!on)}));
-addEventListener('pointerdown',()=>{setTimeout(()=>{if(!started){started=true;setMusic(true)}},0)},{once:true});
-function sfx(){try{audio();const t=ctx.currentTime;[84,88,91,96].forEach((m,i)=>bell(F(m),t+i*.06,.5,.08,ctx.destination))}catch(e){}}
+const first=e=>{if(started)return;started=true;if(e.target.closest&&e.target.closest('#song,#mfab'))return;setMusic(true)};
+['touchend','click','keydown'].forEach(t=>document.addEventListener(t,first,true));
+function sfx(){try{audio();const t=ctx.currentTime;[84,88,91,96].forEach((m,i)=>bell(F(m),t+i*.06,.5,.18,ctx.destination))}catch(e){}}
 
 /* confetti: stars, hearts, dots */
 const cv=$('#fx'),g=cv.getContext('2d');let P=[],run=false;
