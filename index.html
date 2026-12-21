@@ -363,14 +363,19 @@ function bell(f,t,d,vol,dest){
   o.connect(g).connect(dest);o.start(t);o.stop(t+d+.05);
  });
 }
+function pad(f,t,d,vol,dest){
+ const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.setValueAtTime(vol*.8,t+d*.6);g.gain.exponentialRampToValueAtTime(.001,t+d);
+ o.connect(g).connect(dest);o.start(t);o.stop(t+d+.05);
+}
 function playLoop(t0){
  const dest=master;let t=t0;
- mel.forEach(([n,d])=>{bell(F(M[n]+12),t,Math.max(.9,d*beat*1.6),.16,dest);t+=d*beat});
+ mel.forEach(([n,d])=>{const f=F(M[n]+12);bell(f,t,Math.max(.9,d*beat*1.6),.16,dest);pad(f/2,t,d*beat*.92,.14,dest);t+=d*beat});
  chords.forEach(([b,c],k)=>{
   const end=k<chords.length-1?chords[k+1][0]:26;
   for(let x=b;x<end;x++){const tt=t0+x*beat,tri=CH[c];
-   bell(F(tri[(x-b)%3]),tt,.8,.05,dest);
-   if((x-b)%3===0)bell(F(tri[0]-12),tt,1.2,.08,dest);}
+   bell(F(tri[(x-b)%3]),tt,.8,.07,dest);
+   if((x-b)%3===0)bell(F(tri[0]-12),tt,1.2,.12,dest);}
  });
 }
 /* render the loop once into a WAV, then play it with an <audio> element:
@@ -384,7 +389,7 @@ function wav(buf){
  const w=(o,s)=>{for(let i=0;i<s.length;i++)b.setUint8(o+i,s.charCodeAt(i))};
  w(0,'RIFF');b.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);
  b.setUint32(24,sr,true);b.setUint32(28,sr*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,n*2,true);
- for(let i=0;i<n;i++){const v=Math.tanh(d[i]*k*1.25)/Math.tanh(1.25);b.setInt16(44+i*2,Math.max(-1,Math.min(1,v))*32767,true)}
+ for(let i=0;i<n;i++){const v=Math.tanh(d[i]*k*3)/Math.tanh(3);b.setInt16(44+i*2,Math.max(-1,Math.min(1,v))*32767,true)}
  return new Blob([b],{type:'audio/wav'});
 }
 try{
