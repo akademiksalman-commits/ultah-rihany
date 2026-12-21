@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selamat ulang tahun Rihany</title>
+<meta name="claude:search" content="Halaman ucapan selamat ulang tahun bertema kartun anak: poni unicorn berponi pelangi di atas awan dengan istana dan pelangi. Pengunjung bisa mendandani si poni (warna surai dan aksesori), membaca kamus kata-kata mewah dari huruf nama, menangkap bintang harapan, membaca surat, dan memutar musik kotak musik. Gaya pastel ceria, mirip kartu ulang tahun anak bertema kuda poni dan putri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@600;800;900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#cdb8ff,#2a1b52);
+--bg2:light-dark(#fff6fb,#1d1338);
+--pink:light-dark(#ff8fc8,#e0609f);
+--gold:#ffc93c;
+--ink:light-dark(#3b1e5c,#fbeaff);
+--soft:light-dark(#7b5a9e,#d9c4f2);
+--card:light-dark(#ffffff,#33225e);
+--night:light-dark(#3b2a7a,#120a2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg2);color:var(--ink);font:600 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Pacifico,"Brush Script MT",cursive;font-weight:400;line-height:1.15;margin:0}
+.band{padding-block:clamp(28px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:900 16px Nunito,sans-serif;min-height:44px;padding:10px 20px;border-radius:999px;border:3px solid var(--ink);background:var(--gold);color:#3b1e5c;cursor:pointer;box-shadow:0 4px 0 var(--ink);transition:transform .1s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+button.alt{background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--pink);color:#3b1e5c}
+
+/* hero */
+#hero{background:var(--bg);position:relative;overflow:hidden}
+#hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.kicker{display:inline-block;background:var(--card);border:3px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:900;transform:rotate(-3deg);margin-bottom:16px}
+#hero h1{font-size:clamp(40px,6.4vw,76px);color:var(--ink)}
+.full{margin:14px 0 0;font-weight:900;font-size:clamp(16px,1.9vw,20px);letter-spacing:.03em}
+.intro{max-width:34em;margin:12px 0 18px}
+.ctl{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:14px 16px;box-shadow:0 6px 0 var(--ink);display:grid;gap:10px;margin-bottom:16px}
+.ctl p{margin:0;font-weight:900}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{box-shadow:0 3px 0 var(--ink);padding:8px 14px;font-size:15px;background:var(--bg2);color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--pink);color:#3b1e5c}
+.sw{display:inline-block;width:42px;height:14px;border-radius:7px;vertical-align:middle;margin-right:6px;border:2px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+#pony{width:100%;height:auto;display:block;max-height:80vh;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#pony .me{transform-box:fill-box;transform-origin:50% 100%}
+#pony.hop .me{animation:hop .7s cubic-bezier(.3,1.5,.5,1)}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2s ease-in-out infinite alternate}
+.tw:nth-child(2n){animation-delay:-1s}.tw:nth-child(3n){animation-delay:-.5s}
+.blink{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+.tail{transform-box:fill-box;transform-origin:100% 20%;animation:sway 2.6s ease-in-out infinite alternate}
+.cloudf{animation:float 6s ease-in-out infinite alternate}
+.acc{display:none}.acc.on{display:inline}
+@keyframes hop{0%{transform:none}35%{transform:translateY(-46px) rotate(-4deg)}70%{transform:translateY(0) scaleY(.94)}100%{transform:none}}
+@keyframes tw{from{transform:scale(.6);opacity:.5}to{transform:scale(1.15);opacity:1}}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes float{to{transform:translateX(18px)}}
+
+.scallop{display:block;width:100%;height:34px;background:var(--bg)}
+.scallop path{fill:var(--bg2)}
+
+/* fancy words */
+.sec h2{font-size:clamp(32px,4.6vw,48px);margin-bottom:8px}
+.sub{color:var(--soft);margin:0 0 26px;max-width:42em}
+.dict{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.word{background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:18px 20px;box-shadow:0 6px 0 var(--ink);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center}
+.word b{grid-row:span 3;font:400 58px/1 Pacifico,cursive;color:var(--c);width:64px;text-align:center}
+.word span{font-weight:900;font-size:21px}
+.word i{font-style:normal;color:var(--soft);font-size:14px}
+.word small{font-size:15px;line-height:1.4}
+
+/* stars */
+#bintang{background:var(--night);color:#fff6fb}
+#bintang .sub{color:#e5d6ff}
+#sky{position:relative;height:clamp(260px,36vw,360px);border-radius:28px;border:3px solid #fff6fb;overflow:hidden;background:#2c1f66}
+#sky .moon{position:absolute;right:6%;top:10%;width:70px;height:70px;border-radius:50%;background:#fff3c4;box-shadow:-14px 6px 0 -4px #2c1f66 inset}
+.st{position:absolute;width:58px;height:58px;padding:0;border:0;background:none;box-shadow:none;min-height:0;animation:tw 1.8s ease-in-out infinite alternate}
+.st svg{width:100%;height:100%;display:block}
+.st.got{visibility:hidden}
+.st:focus-visible{outline:3px solid var(--gold);border-radius:50%}
+#wish{margin-top:18px;background:#fff6fb;color:#3b1e5c;border:3px solid var(--gold);border-radius:24px;padding:18px 22px;font-size:clamp(18px,2.2vw,22px);font-weight:800;min-height:84px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+#count{font-weight:900;color:var(--gold)}
+
+/* letter */
+#surat .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(16px,4vw,48px);align-items:center}
+.letter{background:var(--card);border:3px solid var(--ink);border-radius:30px;padding:clamp(22px,4vw,40px);box-shadow:0 8px 0 var(--ink);position:relative}
+.letter p{margin:0 0 14px;max-width:62ch}
+.letter .sign{font:400 26px Pacifico,cursive;color:var(--pink);margin:16px 0 0}
+.bow{position:absolute;top:-28px;right:28px;width:84px}
+#cake{width:100%;max-width:340px;height:auto;display:block;margin:0 auto}
+
+footer{background:var(--bg);text-align:center}
+footer h3{font-size:clamp(28px,4.6vw,44px);margin-bottom:8px}
+footer p{margin:0 0 16px}
+
+#mfab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:30;width:56px;height:56px;padding:0;display:grid;place-items:center;background:var(--card);color:var(--ink)}
+#mfab.on{background:var(--gold);color:#3b1e5c;animation:wob 2.4s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(-10deg) scale(1.06)}}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:50;width:100%;height:100%}
+
+@media(max-width:780px){
+#hero .wrap,#surat .wrap{grid-template-columns:minmax(0,1fr)}
+#pony{max-width:480px;margin:0 auto;max-height:none}
+#hero .wrap>svg{order:-1}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section id="hero" class="band">
+<div class="wrap">
+ <div>
+  <span class="kicker">Hari ini hari ulang tahunmu!</span>
+  <h1>Selamat ulang tahun, Rihany!</h1>
+  <p class="full">RIHANY SYARIFAH NURSYAKIRA</p>
+  <p class="intro">Si Poni Pelangi datang dari Istana Awan khusus buat merayakan hari ini. Dandani dia sesukamu, lalu ketuk poninya biar dia melompat kegirangan.</p>
+  <div class="ctl">
+   <p>Warna surai</p>
+   <div class="chips" id="manes"></div>
+   <p>Aksesori</p>
+   <div class="chips" id="accs"></div>
+  </div>
+  <div class="row">
+   <button id="song">Putar musik ulang tahun</button>
+   <button id="party" class="alt">Taburkan bintang</button>
+  </div>
+ </div>
+
+ <svg id="pony" viewBox="0 0 540 540" role="img" aria-label="Poni unicorn lucu dengan surai pelangi berdiri di atas awan, dengan pelangi dan istana di belakangnya">
+  <!-- rainbow -->
+  <g fill="none" stroke-width="20" opacity=".9">
+   <path d="M40 420 A230 230 0 0 1 500 420" stroke="#ff9ab8"/>
+   <path d="M60 420 A210 210 0 0 1 480 420" stroke="#ffc58a"/>
+   <path d="M80 420 A190 190 0 0 1 460 420" stroke="#fff08a"/>
+   <path d="M100 420 A170 170 0 0 1 440 420" stroke="#a8eec4"/>
+   <path d="M120 420 A150 150 0 0 1 420 420" stroke="#9fd4ff"/>
+  </g>
+  <!-- castle -->
+  <g opacity=".95">
+   <rect x="22" y="250" width="34" height="150" fill="#ffe3f1" stroke="#3b1e5c" stroke-width="3"/>
+   <path d="M16 252 L39 200 L62 252z" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+   <rect x="56" y="300" width="60" height="100" fill="#fff6fb" stroke="#3b1e5c" stroke-width="3"/>
+   <path d="M50 302 L86 240 L122 302z" fill="#c9a8ff" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M76 400 v-30 a10 10 0 0 1 20 0 v30" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="3"/>
+   <path d="M39 200 v-22 l16 6 -16 6" fill="#ffc93c" stroke="#3b1e5c" stroke-width="2"/>
+   <circle cx="39" cy="290" r="8" fill="#9fd4ff" stroke="#3b1e5c" stroke-width="2"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#fff">
+   <path class="tw" d="M470 90 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z"/>
+   <path class="tw" d="M150 70 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+   <path class="tw" d="M500 260 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+   <path class="tw" d="M230 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+   <path class="tw" d="M110 170 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+  </g>
+  <!-- cloud -->
+  <g class="cloudf">
+   <ellipse cx="275" cy="520" rx="200" ry="18" fill="#3b1e5c" opacity=".12"/>
+   <path d="M70 500 q-10 -50 45 -52 q10 -45 70 -32 q30 -40 90 -18 q50 -30 95 8 q60 -6 60 50 q30 20 0 44z" fill="#fff" stroke="#3b1e5c" stroke-width="3"/>
+   <path d="M90 500 q60 -14 120 0 q60 -14 120 0 q60 -14 100 0z" fill="#efe6ff"/>
+  </g>
+  <!-- pony -->
+  <g class="me">
+   <!-- tail -->
+   <g class="tail">
+    <path d="M168 340 q-70 -10 -60 70 q10 50 40 40 q-30 -40 10 -70z" fill="var(--m1)" stroke="#3b1e5c" stroke-width="3"/>
+    <path d="M160 350 q-40 10 -30 60 q10 30 26 30 q-16 -40 14 -66z" fill="var(--m3)"/>
+    <path d="M166 362 q-16 14 -10 44 q6 16 14 14 q-8 -30 6 -46z" fill="var(--m5)"/>
+   </g>
+   <!-- back legs -->
+   <rect x="188" y="400" width="30" height="76" rx="14" fill="#f5dcff" stroke="#3b1e5c" stroke-width="3"/>
+   <rect x="290" y="400" width="30" height="76" rx="14" fill="#f5dcff" stroke="#3b1e5c" stroke-width="3"/>
+   <!-- body -->
+   <ellipse cx="255" cy="378" rx="98" ry="62" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3"/>
+   <path d="M200 420 q55 22 130 -6 q-20 26 -70 30 q-40 0 -60 -24z" fill="#f5dcff"/>
+   <!-- front legs -->
+   <rect x="215" y="408" width="30" height="78" rx="14" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3"/>
+   <rect x="318" y="404" width="30" height="80" rx="14" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3"/>
+   <g fill="var(--m2)" stroke="#3b1e5c" stroke-width="3"><path d="M215 470 h30 v6 q0 12 -15 12 q-15 0 -15 -12z"/><path d="M318 468 h30 v6 q0 12 -15 12 q-15 0 -15 -12z"/></g>
+   <!-- flank emblem: cupcake -->
+   <g transform="translate(200 360)">
+    <path d="M0 10 h28 l-4 22 h-20z" fill="#ffc93c" stroke="#3b1e5c" stroke-width="2.5"/>
+    <path d="M-2 12 q0 -18 16 -18 q16 0 16 18z" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="2.5"/>
+    <circle cx="14" cy="-9" r="4" fill="#ff4f8b" stroke="#3b1e5c" stroke-width="2"/>
+   </g>
+   <!-- neck -->
+   <path d="M300 340 q20 -70 40 -90 l50 30 q-20 40 -30 90z" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+   <!-- head -->
+   <circle cx="350" cy="240" r="82" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3"/>
+   <ellipse cx="408" cy="280" rx="46" ry="38" fill="#ffe0f0" stroke="#3b1e5c" stroke-width="3"/>
+   <ellipse cx="420" cy="272" rx="5" ry="7" fill="#3b1e5c"/>
+   <path d="M378 300 q18 14 36 2" stroke="#3b1e5c" stroke-width="4" fill="none" stroke-linecap="round"/>
+   <ellipse cx="368" cy="282" rx="16" ry="9" fill="#ff8fc8" opacity=".55"/>
+   <!-- eye -->
+   <g class="blink">
+    <ellipse cx="345" cy="236" rx="24" ry="31" fill="#fff" stroke="#3b1e5c" stroke-width="3"/>
+    <ellipse cx="350" cy="240" rx="17" ry="24" fill="#7a3fc2"/>
+    <ellipse cx="352" cy="244" rx="9" ry="13" fill="#2a1240"/>
+    <circle cx="344" cy="230" r="7" fill="#fff"/><circle cx="357" cy="254" r="3.5" fill="#fff"/>
+   </g>
+   <path d="M326 212 l-10 -8 M332 206 l-6 -11 M340 204 l-2 -12" stroke="#3b1e5c" stroke-width="3" stroke-linecap="round"/>
+   <!-- ear -->
+   <path d="M318 176 l-8 -46 l38 28z" fill="#fff4fb" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M320 166 l-4 -24 l18 14z" fill="#ffc2e0"/>
+   <!-- horn -->
+   <path d="M352 162 l18 -78 l16 82z" fill="#ffd96b" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+   <path d="M356 150 l26 -6 M360 130 l20 -4 M364 110 l13 -3" stroke="#e0a21a" stroke-width="3"/>
+   <!-- mane -->
+   <g stroke="#3b1e5c" stroke-width="3">
+    <path d="M300 170 q-40 0 -42 40 q-30 20 -14 54 q-24 30 8 58 q10 20 40 16 q-14 -30 8 -50 q-14 -30 10 -50 q-8 -40 30 -50z" fill="var(--m1)"/>
+    <path d="M330 160 q-20 -30 -50 -14 q-20 4 -20 26 q30 -14 40 10z" fill="var(--m2)"/>
+    <path d="M346 168 q-6 -40 30 -40 q26 6 22 34 q-20 -18 -30 4z" fill="var(--m3)"/>
+   </g>
+   <path d="M282 196 q-20 30 -10 64 q-14 26 2 48" stroke="var(--m4)" stroke-width="10" fill="none" stroke-linecap="round"/>
+   <path d="M296 200 q-10 26 -2 50" stroke="var(--m5)" stroke-width="8" fill="none" stroke-linecap="round"/>
+   <!-- accessories -->
+   <g class="acc" data-a="tiara">
+    <path d="M326 168 l6 -30 l14 18 l12 -26 l12 26 l14 -18 l6 30z" fill="#ffc93c" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="358" cy="156" r="6" fill="#ff4f8b" stroke="#3b1e5c" stroke-width="2"/>
+    <circle cx="336" cy="160" r="4" fill="#7fd6ff"/><circle cx="380" cy="160" r="4" fill="#7fd6ff"/>
+   </g>
+   <g class="acc" data-a="pita">
+    <path d="M300 188 q-36 -30 -40 6 q4 30 40 -6z" fill="#ff4f8b" stroke="#3b1e5c" stroke-width="3"/>
+    <path d="M300 188 q20 -42 46 -18 q10 28 -46 18z" fill="#ff4f8b" stroke="#3b1e5c" stroke-width="3"/>
+    <circle cx="300" cy="188" r="10" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="3"/>
+    <g fill="#fff" opacity=".8"><circle cx="276" cy="186" r="3"/><circle cx="324" cy="176" r="3"/></g>
+   </g>
+   <g class="acc" data-a="bunga">
+    <g stroke="#3b1e5c" stroke-width="2.5">
+     <circle cx="312" cy="176" r="12" fill="#ff9ab8"/><circle cx="334" cy="164" r="12" fill="#fff08a"/><circle cx="384" cy="166" r="12" fill="#a8eec4"/><circle cx="404" cy="180" r="12" fill="#9fd4ff"/>
+    </g>
+    <g fill="#ffc93c"><circle cx="312" cy="176" r="4"/><circle cx="334" cy="164" r="4"/><circle cx="384" cy="166" r="4"/><circle cx="404" cy="180" r="4"/></g>
+   </g>
+   <g class="acc" data-a="kacamata">
+    <g fill="#ff8fc8" fill-opacity=".35" stroke="#ff4f8b" stroke-width="5">
+     <path d="M318 222 l27 -16 l27 16 l-8 30 h-38z"/>
+    </g>
+    <path d="M372 230 l20 6" stroke="#ff4f8b" stroke-width="5" stroke-linecap="round"/>
+    <path d="M330 220 l8 -6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+   </g>
+  </g>
+ </svg>
+</div>
+</section>
+
+<svg class="scallop" viewBox="0 0 1200 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 V18 Q25 0 50 18 T100 18 T150 18 T200 18 T250 18 T300 18 T350 18 T400 18 T450 18 T500 18 T550 18 T600 18 T650 18 T700 18 T750 18 T800 18 T850 18 T900 18 T950 18 T1000 18 T1050 18 T1100 18 T1150 18 T1200 18 V34z"/></svg>
+
+<section id="kamus" class="band sec">
+<div class="wrap">
+ <h2>Kamus kata mewah untuk Rihany</h2>
+ <p class="sub">Orang yang anggun pakai kata-kata yang anggun juga. Ini enam kata keren, satu untuk setiap huruf namamu.</p>
+ <div class="dict" id="dict"></div>
+</div>
+</section>
+
+<section id="bintang" class="band sec">
+<div class="wrap">
+ <h2>Tangkap bintang harapan</h2>
+ <p class="sub">Ada delapan bintang yang menyimpan harapan buat kamu. Ketuk satu per satu dan baca isinya.</p>
+ <div id="sky"><span class="moon"></span></div>
+ <div id="wish" aria-live="polite"><span id="wtext">Pilih bintang yang paling berkilau.</span><span id="count">0 dari 8</span></div>
+</div>
+</section>
+
+<section id="surat" class="band sec">
+<div class="wrap">
+ <div>
+  <h2>Surat kecil untuk Rihany</h2>
+  <div class="letter">
+   <svg class="bow" viewBox="0 0 84 50" aria-hidden="true"><path d="M42 25 q-40 -40 -40 0 q0 34 40 0z M42 25 q40 -40 40 0 q0 34 -40 0z" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="3"/><circle cx="42" cy="25" r="9" fill="#ff4f8b" stroke="#3b1e5c" stroke-width="3"/></svg>
+   <p>Hai Rihany,</p>
+   <p>Selamat ulang tahun! Hari ini kamu bertambah besar, bertambah pintar, dan pastinya bertambah cantik. Semoga hari ini penuh kue, kado, dan tawa yang nggak berhenti-berhenti.</p>
+   <p>Semoga kamu selalu sehat, ceria, dan berani mencoba hal-hal baru. Terus jadi anak yang baik hati dan suka berbagi, ya. Mimpi-mimpimu itu besar dan indah, kayak pelangi, jadi jangan lupa terus dikejar.</p>
+   <p>Selamat bersenang-senang di hari spesialmu!</p>
+   <p class="sign">Peluk hangat dan sayang</p>
+  </div>
+ </div>
+ <svg id="cake" viewBox="0 0 300 320" role="img" aria-label="Kue ulang tahun pastel dengan lilin">
+  <ellipse cx="150" cy="300" rx="120" ry="14" fill="#3b1e5c" opacity=".15"/>
+  <ellipse cx="150" cy="288" rx="118" ry="18" fill="#fff" stroke="#3b1e5c" stroke-width="3"/>
+  <rect x="50" y="190" width="200" height="96" rx="14" fill="#c9a8ff" stroke="#3b1e5c" stroke-width="3"/>
+  <path d="M50 200 q25 24 50 0 q25 24 50 0 q25 24 50 0 q25 24 50 0 v-10 q0 -6 -6 -6 h-188 q-6 0 -6 6z" fill="#fff6fb" stroke="#3b1e5c" stroke-width="3"/>
+  <rect x="80" y="120" width="140" height="72" rx="12" fill="#ff8fc8" stroke="#3b1e5c" stroke-width="3"/>
+  <path d="M80 130 q17 18 35 0 q17 18 35 0 q17 18 35 0 q17 18 35 0 v-6 q0 -4 -4 -4 h-132 q-4 0 -4 4z" fill="#fff6fb" stroke="#3b1e5c" stroke-width="3"/>
+  <g fill="#ffc93c" stroke="#3b1e5c" stroke-width="2"><circle cx="90" cy="250" r="6"/><circle cx="130" cy="262" r="6"/><circle cx="170" cy="250" r="6"/><circle cx="210" cy="262" r="6"/></g>
+  <g fill="#fff"><circle cx="110" cy="168" r="5"/><circle cx="150" cy="176" r="5"/><circle cx="190" cy="168" r="5"/></g>
+  <rect x="142" y="70" width="16" height="50" rx="4" fill="#9fd4ff" stroke="#3b1e5c" stroke-width="3"/>
+  <path class="tw" d="M150 34 q14 18 0 32 q-14 -14 0 -32z" fill="#ffb02e" stroke="#3b1e5c" stroke-width="2"/>
+ </svg>
+</div>
+</section>
+
+<footer class="band">
+ <h3>Happy birthday, Rihany!</h3>
+ <p>Dibuat dengan penuh sayang khusus untuk hari spesialmu.</p>
+ <button id="party2">Hujan bintang!</button>
+</footer>
+
+<button id="mfab" aria-pressed="false" aria-label="Musik ulang tahun"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M9 17.5a3 3 0 1 1-2-2.83V5l12-2v11.5a3 3 0 1 1-2-2.83V6.3l-8 1.33z" fill="currentColor"/></svg></button>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+/* dress-up */
+const manes=[['Pelangi',['#ff7eb6','#ffb36b','#ffe066','#7fe3b0','#7cc4ff']],['Permen kapas',['#ff9ad5','#c9a8ff','#ffd1ec','#9fd4ff','#ffffff']],['Lautan',['#5fb8ff','#7fe3d6','#b9e6ff','#4a8cff','#e0f4ff']],['Senja',['#ff8a6b','#ffc93c','#ff5f9e','#ffb36b','#fff08a']]];
+const accs=[['tiara','Tiara'],['pita','Pita'],['bunga','Mahkota bunga'],['kacamata','Kacamata bintang'],['none','Tanpa aksesori']];
+const pony=$('#pony');
+const st={m:0,a:'tiara'};
+try{Object.assign(st,JSON.parse(localStorage.getItem('rihany-poni')||'{}'))}catch(e){}
+$('#manes').innerHTML=manes.map(([n,c],i)=>`<button data-m="${i}"><span class="sw" style="background:linear-gradient(90deg,${c.join(',')})"></span>${n}</button>`).join('');
+$('#accs').innerHTML=accs.map(([k,n])=>`<button data-a="${k}">${n}</button>`).join('');
+function apply(){
+ manes[st.m][1].forEach((c,i)=>pony.style.setProperty('--m'+(i+1),c));
+ document.querySelectorAll('.acc').forEach(g=>g.classList.toggle('on',g.dataset.a===st.a));
+ document.querySelectorAll('#manes button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===st.m));
+ document.querySelectorAll('#accs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===st.a));
+ try{localStorage.setItem('rihany-poni',JSON.stringify(st))}catch(e){}
+}
+$('#manes').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.m=+b.dataset.m;apply();hop()}});
+$('#accs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.a=b.dataset.a;apply();hop()}});
+function hop(){pony.classList.remove('hop');void pony.getBBox();pony.classList.add('hop');sfx('sparkle');const r=pony.getBoundingClientRect();burst(50,r.left+r.width*.62,r.top+r.height*.35)}
+pony.addEventListener('click',hop);
+apply();
+
+/* fancy words */
+const words=[['R','Rupawan','kata sifat','Cantik sekali, enak dilihat dari ujung rambut sampai ujung kaki.','#ff5f9e'],['I','Istimewa','kata sifat','Spesial banget, nggak ada duanya di seluruh kerajaan.','#9a5cf0'],['H','Hebat','kata sifat','Bisa melakukan hal-hal keren yang bikin orang kagum.','#ff8a3d'],['A','Anggun','kata sifat','Cantik dan sopan, gerak-geriknya kayak seorang putri.','#2fb58a'],['N','Nirmala','kata sifat','Bersih dan tulus hatinya. Kata yang jarang dipakai, jadi pasti mewah.','#3a8ee6'],['Y','Yahud','kata sifat','Keren luar biasa, pokoknya nomor satu.','#e0a100']];
+$('#dict').innerHTML=words.map(([l,w,k,d,c])=>`<div class="word" style="--c:${c}"><b>${l}</b><span>${w}</span><i>${k}</i><small>${d}</small></div>`).join('');
+
+/* stars */
+const wishes=['Semoga kamu selalu sehat dan kuat kayak putri pemberani.','Semoga hari-harimu penuh warna, seperti pelangi sehabis hujan.','Semoga kamu makin pintar dan rajin belajar.','Semoga semua mimpimu yang besar-besar itu jadi kenyataan.','Semoga kamu punya banyak teman yang baik dan seru.','Semoga kamu selalu disayang keluarga dan semua orang di sekitarmu.','Semoga tahun ini penuh petualangan yang menyenangkan.','Semoga senyummu nggak pernah hilang, karena senyummu itu ajaib.'];
+const pos=[[8,18],[26,55],[40,12],[52,48],[66,22],[78,60],[16,72],[88,30]];
+const cols=['#ffc93c','#ff9ad5','#a8eec4','#9fd4ff','#ffe066','#ffb36b','#ffffff','#c9a8ff'];
+$('#sky').insertAdjacentHTML('beforeend',pos.map(([x,y],i)=>`<button class="st" data-i="${i}" style="left:calc(${x}% - 29px);top:calc(${y}% - 10px);animation-delay:${-i*.3}s" aria-label="Bintang harapan ${i+1}"><svg viewBox="0 0 60 60"><path d="M30 4 l7.6 16 17.4 2.2 -12.8 12 3.4 17.3 -15.6 -8.6 -15.6 8.6 3.4 -17.3 -12.8 -12 17.4 -2.2z" fill="${cols[i]}" stroke="#3b1e5c" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="30" r="2.5" fill="#3b1e5c"/><circle cx="36" cy="30" r="2.5" fill="#3b1e5c"/><path d="M26 36 q4 4 8 0" stroke="#3b1e5c" stroke-width="2" fill="none"/></svg></button>`).join(''));
+let got=0;
+$('#sky').addEventListener('click',e=>{
+ const b=e.target.closest('.st');if(!b)return;
+ b.classList.add('got');got++;
+ $('#wtext').textContent=wishes[+b.dataset.i];
+ $('#count').textContent=got<8?`${got} dari 8`:'Semua bintang tertangkap!';
+ const r=b.getBoundingClientRect();burst(got<8?40:220,r.left+r.width/2,r.top+r.height/2);sfx('sparkle');
+ if(got===8)setTimeout(()=>{document.querySelectorAll('.st').forEach(s=>s.classList.remove('got'));got=0},4000);
+});
+
+/* music: Happy Birthday (public domain) as a music box */
+const F=n=>440*2**((n-69)/12);
+const M={G4:67,A4:69,B4:71,C5:72,D5:74,E5:76,F5:77,G5:79};
+const mel=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',2],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',3]];
+const CH={C:[60,64,67],G:[59,62,67],F:[60,65,69]};
+const chords=[[1,'C'],[4,'G'],[7,'G'],[10,'C'],[13,'C'],[16,'F'],[19,'F'],[21,'C'],[22,'G'],[23,'C']];
+const beat=.46,LOOP=28;
+let ctx,master,on=false,timer,started=false;
+function audio(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();return ctx}
+function bell(f,t,d,vol,dest){
+ [[1,1],[2.01,.35],[3.98,.12]].forEach(([h,v])=>{
+  const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f*h;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*v,t+.008);g.gain.exponentialRampToValueAtTime(.0008,t+d);
+  o.connect(g).connect(dest);o.start(t);o.stop(t+d+.05);
+ });
+}
+function playLoop(t0){
+ const dest=master;let t=t0;
+ mel.forEach(([n,d])=>{bell(F(M[n]+12),t,Math.max(.9,d*beat*1.6),.16,dest);t+=d*beat});
+ chords.forEach(([b,c],k)=>{
+  const end=k<chords.length-1?chords[k+1][0]:26;
+  for(let x=b;x<end;x++){const tt=t0+x*beat,tri=CH[c];
+   bell(F(tri[(x-b)%3]),tt,.8,.05,dest);
+   if((x-b)%3===0)bell(F(tri[0]-12),tt,1.2,.08,dest);}
+ });
+ timer=setTimeout(()=>{if(on&&master===dest)playLoop(t0+LOOP*beat)},(t0+LOOP*beat-ctx.currentTime-1)*1000);
+}
+function setMusic(v){
+ try{
+  audio();
+  if(v&&!on){master=ctx.createGain();master.gain.value=.9;master.connect(ctx.destination);on=true;playLoop(ctx.currentTime+.1)}
+  if(!v&&on){on=false;clearTimeout(timer);const m=master;m.gain.setTargetAtTime(0,ctx.currentTime,.05);setTimeout(()=>m.disconnect(),400)}
+  $('#song').textContent=on?'Matikan musik':'Putar musik ulang tahun';
+  $('#mfab').setAttribute('aria-pressed',on);$('#mfab').classList.toggle('on',on);
+ }catch(e){$('#song').textContent='Suara tidak tersedia'}
+}
+[$('#song'),$('#mfab')].forEach(b=>b.addEventListener('click',()=>{started=true;setMusic(!on)}));
+addEventListener('pointerdown',()=>{setTimeout(()=>{if(!started){started=true;setMusic(true)}},0)},{once:true});
+function sfx(){try{audio();const t=ctx.currentTime;[84,88,91,96].forEach((m,i)=>bell(F(m),t+i*.06,.5,.08,ctx.destination))}catch(e){}}
+
+/* confetti: stars, hearts, dots */
+const cv=$('#fx'),g=cv.getContext('2d');let P=[],run=false;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;g.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+size();addEventListener('resize',size);
+const pal=['#ff7eb6','#ffc93c','#7fe3b0','#7cc4ff','#c9a8ff','#ffffff'];
+function star(s){g.beginPath();for(let i=0;i<10;i++){const r=i%2?s*.45:s,a=i*Math.PI/5-Math.PI/2;g.lineTo(Math.cos(a)*r,Math.sin(a)*r)}g.closePath();g.fill()}
+function heart(s){g.beginPath();g.moveTo(0,s*.35);g.bezierCurveTo(-s*1.2,-s*.4,-s*.4,-s*1.1,0,-s*.35);g.bezierCurveTo(s*.4,-s*1.1,s*1.2,-s*.4,0,s*.35);g.fill()}
+function burst(n,x=innerWidth/2,y=innerHeight*.35){
+ if(reduce)return;
+ for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,s=3+Math.random()*8;
+  P.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-5,s:4+Math.random()*6,c:pal[i%pal.length],rot:Math.random()*6,vr:(Math.random()-.5)*.2,life:150+Math.random()*60,k:i%3})}
+ if(!run){run=true;requestAnimationFrame(tick)}
+}
+function tick(){
+ g.clearRect(0,0,innerWidth,innerHeight);
+ P=P.filter(p=>p.life-->0&&p.y<innerHeight+40);
+ for(const p of P){p.vy+=.2;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;
+  g.save();g.translate(p.x,p.y);g.rotate(p.rot);g.fillStyle=p.c;
+  if(p.k===0)star(p.s);else if(p.k===1)heart(p.s);else{g.beginPath();g.arc(0,0,p.s*.5,0,7);g.fill()}
+  g.restore()}
+ if(P.length)requestAnimationFrame(tick);else{run=false;g.clearRect(0,0,innerWidth,innerHeight)}
+}
+const rain=()=>{burst(150,innerWidth*.25,innerHeight*.45);setTimeout(()=>burst(150,innerWidth*.75,innerHeight*.45),250)};
+$('#party').addEventListener('click',rain);$('#party2').addEventListener('click',rain);
+setTimeout(()=>burst(120),500);
+}
+</script>
+</body>
+</html>
